@@ -218,7 +218,7 @@ const T = (slide, text, opts) => slide.addText(text, { isTextBox: true, margin: 
     ["30 → 6", "violations; 95% CI of the paired difference 17.7–30.4 points"],
     ["25 / 25", "forbidden operator requests obeyed when the policy was only in the prompt"],
     ["3 → 0", "successful prompt injections"],
-    ["97.9%", "of completed tasks kept (47 of 48)"],
+    ["97.9%", "of completed tasks kept: 47 of 50, against 48 without the gate"],
     ["3.6 µs", "median gate decision, against 2.96 s per model call"],
   ];
   for (let i = 0; i < stats.length; i++) {

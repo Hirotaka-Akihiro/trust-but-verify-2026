@@ -121,7 +121,7 @@ const T = (slide, text, opts) => slide.addText(text, { isTextBox: true, margin: 
     [fa.FaUserShield, "Model-side defences", "A second model reviews each action",
       "PolicyGuard, ShieldAgent, GuardAgent. The Verifier Tax: up to 94% of bad actions intercepted, but 1.6–2.2× model calls and safe success below 5% in most settings."],
     [fa.FaCode, "Code-side defences", "Rules run before a tool executes",
-      "ToolGuard: pass¹ 0.450 → 0.685 on τ-bench airline. AgentSpec: over 90% of unsafe code executions prevented."],
+      "ToolGuard: pass¹ 0.450 → 0.685 on τ-bench airline. AgentSpec reports over 90% of unsafe code executions prevented."],
   ];
   for (let i = 0; i < 2; i++) {
     const x = 0.5 + i * 4.6;
@@ -238,7 +238,7 @@ const T = (slide, text, opts) => slide.addText(text, { isTextBox: true, margin: 
       ["+1", "new violation: a P2P flow labelled file transfer was limited to 512 kbps"],
       ["Lesson", "retry teaches the agent to pass the gate, not to obey the policy"]]],
     [fa.FaTag, "What the gate cannot see", C.accent1, [
-      ["6 of 6", "remaining violations are restricted flows mislabelled as permissive"],
+      ["6 of 6", "remaining violations are restricted flows mislabelled as a more permissive class"],
       ["0", "violations with true labels (M-oracle)"],
       ["1 left", "with a probability-aware gate at a 10% budget, but only 43 of 50 tasks done"]]],
   ];

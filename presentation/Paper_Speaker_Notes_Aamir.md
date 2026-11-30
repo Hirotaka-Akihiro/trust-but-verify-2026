@@ -10,7 +10,7 @@ AI agents no longer just chat. They call tools, and a tool call changes somethin
 *Point at the dark "Research problem" box.*
 
 **3. Existing work and the gap** (~30 s)
-People have tried two fixes. One: hire a second AI to watch the first. It catches up to 94 percent of bad actions, but costs up to 2.2 times the model calls, and safe task success stayed under 5 percent in most settings. Two: write the rules as code that runs before a tool executes, like ToolGuard and AgentSpec. Neither had been tried on an agent acting on single network flows. That is our gap.
+People have tried two fixes. One: hire a second AI to watch the first. It catches up to 94 percent of bad actions, but costs up to 2.2 times the model calls, and safe task success stayed under 5 percent in most settings. Two: write the rules as code that runs before a tool executes, like ToolGuard and AgentSpec. None of the studies we reviewed tested them on an agent acting on single network flows. That is our gap.
 *Point at the orange "Gap" box.*
 
 **4. Research questions and objectives** (~29 s)

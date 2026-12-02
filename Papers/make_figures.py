@@ -5,6 +5,7 @@ Palette: one blue family + one orange accent; vector PDF at IEEE column widths
 Run: python Papers/make_figures.py
 """
 import json
+import os
 from pathlib import Path
 
 import matplotlib
@@ -15,8 +16,9 @@ import pandas as pd
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
 ROOT = Path(__file__).resolve().parents[1]
-RES, OUT = ROOT / "implementation" / "results", Path(__file__).with_name("figs")
-OUT.mkdir(exist_ok=True)
+RES = Path(os.environ.get("FIG_RESULTS") or ROOT / "implementation" / "results")   # overridable for Demo/
+OUT = Path(os.environ.get("FIG_OUT") or Path(__file__).with_name("figs"))
+OUT.mkdir(parents=True, exist_ok=True)
 NAVY, BLUE, MID, LIGHT, PALE, TINT = "#0B3C68", "#1F5C99", "#4A86C5", "#9CC1E6", "#D6E6F5", "#EEF4FB"
 ORANGE, GRAY = "#D9822B", "#7F7F7F"
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 7.5,

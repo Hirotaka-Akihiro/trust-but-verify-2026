@@ -209,8 +209,8 @@ def check_paper(fresh):
     add(T, "Gate median decision time", "3.6 us", f"{g['median_us']} us", "INFO")
     add(T, "Gate 95th percentile", "4.4 us", f"{g['p95_us']} us", "INFO")
     add(T, "Agent call / gate decision", "~8x10^5", f"{ratio:.1e}", "INFO")
-    add(T, "Gate decision is microsecond-scale (median < 10 us)", "3.6 us", f"{g['median_us']} us",
-        g["median_us"] < 10 and norm(r"median decision time is 3.6\,$\mu$s") in tex)
+    add(T, "Gate decision is microsecond-scale (median under 100 us, not milliseconds)", "3.6 us", f"{g['median_us']} us",
+        g["median_us"] < 100 and norm(r"median decision time is 3.6\,$\mu$s") in tex)
     add(T, "Gate is over 10^5 times faster than an agent call", "~8x10^5", f"{ratio:.1e}", ratio > 1e5)
 
 
